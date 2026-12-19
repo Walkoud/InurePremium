@@ -254,6 +254,7 @@
     <string name="org.woheller69.arity" translatable="false">Apache-2.0</string>
     <string name="org.arkikeskus.launcher" translatable="false">Apache-2.0</string>
     <string name="io.github.kotchwane.arkitekturo" translatable="false">GPL-3.0-only</string>
+    <string name="dev.armbat" translatable="false">Apache-2.0</string>
     <string name="com.anysoftkeyboard.languagepack.armenian2" translatable="false">Apache-2.0</string>
     <string name="com.dnfapps.arrmatey" translatable="false">MIT</string>
     <string name="com.sidhant.arrowescape" translatable="false">GPL-3.0-only</string>
@@ -1621,7 +1622,6 @@
     <string name="de.duenndns.gmdice" translatable="false">GPL-2.0-only</string>
     <string name="net.retiolus.ganxet" translatable="false">GPL-3.0-or-later</string>
     <string name="com.fr.laboussole.track" translatable="false">AGPL-3.0-only</string>
-    <string name="com.fearmikey.garage" translatable="false">MIT</string>
     <string name="by.yauhenl.gardine" translatable="false">GPL-3.0-only</string>
     <string name="org.woheller69.spritpreise" translatable="false">GPL-3.0-only</string>
     <string name="org.piepmeyer.gauguin" translatable="false">GPL-3.0-only</string>
@@ -2188,6 +2188,7 @@
     <string name="player.efis.data.zar.aus" translatable="false">Apache-2.0</string>
     <string name="player.efis.pfd" translatable="false">Apache-2.0</string>
     <string name="player.efis.pfd.ink" translatable="false">Apache-2.0</string>
+    <string name="player.efis.pfd.uni" translatable="false">Apache-2.0</string>
     <string name="com.rtneg.kyuubimask" translatable="false">MIT</string>
     <string name="ee.ioc.phon.android.speak" translatable="false">Apache-2.0</string>
     <string name="io.github.strongsand.lshell" translatable="false">GPL-3.0-or-later</string>
@@ -3043,6 +3044,7 @@
     <string name="com.vayun.files" translatable="false">GPL-3.0-or-later</string>
     <string name="it.feio.android.omninotes.foss" translatable="false">GPL-3.0-only</string>
     <string name="omnibeat.app" translatable="false">AGPL-3.0-only</string>
+    <string name="com.rogeriodocarmo.morse" translatable="false">MIT</string>
     <string name="app.omnitext" translatable="false">MIT</string>
     <string name="br.com.valdenor.ondeguardei" translatable="false">MIT</string>
     <string name="com.sidhant.oneline" translatable="false">GPL-3.0-only</string>
@@ -3222,6 +3224,7 @@
     <string name="io.github.omegadestroyer.pairfree" translatable="false">GPL-3.0-or-later</string>
     <string name="rak.pixellwp" translatable="false">GPL-3.0-only</string>
     <string name="app.palimpsest" translatable="false">GPL-3.0-only</string>
+    <string name="com.git.amarradi.palatschinkencounter" translatable="false">Apache-2.0</string>
     <string name="app.panoramax" translatable="false">AGPL-3.0-only</string>
     <string name="eu.domob.panoramicon" translatable="false">GPL-3.0-or-later</string>
     <string name="fr.gibinot.panosp" translatable="false">GPL-3.0-or-later</string>
@@ -3797,6 +3800,7 @@
     <string name="org.runnerup.free" translatable="false">GPL-3.0-only</string>
     <string name="me.biplobsd.rsm" translatable="false">MIT</string>
     <string name="com.zappbrannigan34.runnnpebridge" translatable="false">Apache-2.0</string>
+    <string name="com.sidhant.runny" translatable="false">GPL-3.0-only</string>
     <string name="com.sphericalkat.rushhour" translatable="false">MIT</string>
     <string name="com.shub39.rush" translatable="false">GPL-3.0-only</string>
     <string name="org.dianqk.ruslin" translatable="false">GPL-3.0-only</string>
@@ -4451,6 +4455,7 @@
     <string name="dev.serge.textlog" translatable="false">AGPL-3.0-only</string>
     <string name="io.github.karino2.texttl" translatable="false">MIT</string>
     <string name="com.rama.teyin" translatable="false">GPL-3.0-or-later</string>
+    <string name="io.github.denis201git.tgspyglass" translatable="false">GPL-3.0-only</string>
     <string name="io.github.valnesfjord.tgwsproxyrs" translatable="false">MIT</string>
     <string name="com.anysoftkeyboard.languagepack.thai" translatable="false">Apache-2.0</string>
     <string name="org.wesnoth.Wesnoth" translatable="false">GPL-2.0-or-later</string>
@@ -4479,6 +4484,7 @@
     <string name="com.dessalines.thumbkey" translatable="false">AGPL-3.0-only</string>
     <string name="net.thunderbird.android.beta" translatable="false">Apache-2.0</string>
     <string name="net.thunderbird.android" translatable="false">Apache-2.0</string>
+    <string name="com.tzii.thysttv" translatable="false">AGPL-3.0-only</string>
     <string name="com.nesbox.tic" translatable="false">MIT</string>
     <string name="app.tice.TICE.production" translatable="false">GPL-3.0-only</string>
     <string name="ch.tichu.counter" translatable="false">AGPL-3.0-or-later</string>
@@ -4784,6 +4790,7 @@
     <string name="com.dozingcatsoftware.vectorcamera" translatable="false">GPL-3.0-only</string>
     <string name="com.dozingcatsoftware.bouncy" translatable="false">GPL-3.0-only</string>
     <string name="io.github.kamui2040.vectorint" translatable="false">GPL-3.0-only</string>
+    <string name="com.fearmikey.garage" translatable="false">MIT</string>
     <string name="com.vedroid.events" translatable="false">GPL-3.0-or-later</string>
     <string name="app.vegan_inspector" translatable="false">GPL-3.0-only</string>
     <string name="dev.davidv.motionsickness" translatable="false">GPL-3.0-only</string>
